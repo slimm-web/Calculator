@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="display">
+         <div id="previous-val" class="previous-val"></div>   
+         <div id="current-val" class="current-val">0</div>
+        </div>
+        <button class="btn-num" onclick="appendNumber('1')">1</button>
+        <button class="btn-num" onclick="appendNumber('2')">2</button>
+        <button class="btn-num" onclick="appendNumber('3')">3</button>
+        <button class="btn-op" onclick="chooseOperator('x')">x</button>
+        <button class="btn-op" onclick="chooseOperator('÷')">÷</button>
+
+        <button class="btn-num" onclick="appendNumber('4')">4</button>
+        <button class="btn-num" onclick="appendNumber('5')">5</button>
+        <button class="btn-num" onclick="appendNumber('6')">6</button>
+        <button class="btn-op" onclick="chooseOperator('+')">+</button>
+        <button class="btn-op" onclick="chooseOperator('-')">-</button>
+
+        <button class="btn-num" onclick="appendNumber('7')">7</button>
+        <button class="btn-num" onclick="appendNumber('8')">8</button>
+        <button class="btn-num" onclick="appendNumber('9')">9</button>
+        <button class="btn-op" onclick="setPercentage()">%</button>
+        <button class="btn-op" onclick="chooseOperator('^')">^</button>
+
+        <button class="btn-num" onclick="appendNumber('.')">.</button>
+        <button class="btn-num" onclick="appendNumber('0')">0</button>
+        <button class="btn-num" onclick="deleteLast()">⌫</button>
+        <button class="btn-clear" onclick="clearDisplay()">C</button>
+        <button class="btn-equals" onclick="compute()">=</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
